@@ -1,0 +1,170 @@
+
+        .header {
+            display: flex;
+            background-color: rgb(240, 187, 216);
+            justify-content: space-between;
+            align-items: center;
+            padding: 6px 15px;
+            margin: -10px;
+            position: sticky;
+            top: 0;
+        }
+        
+        .header .logo {
+            width: 70px;
+            border-radius: 50%;
+            box-shadow: 2px 2px 2px black;
+
+        }
+
+        .header .information {
+            display: flex;
+            margin: 20px;
+        }
+
+        .header .info-home {
+            margin-right: 20px;
+            font-weight: bold;
+            font-size: 45px;
+            text-shadow: 2px 2px 1px black;
+        }
+
+        .header a {
+            text-decoration: none;
+            color: rgb(9, 180, 134);
+            border: 3px solid whitesmoke;
+            box-shadow: 2px 2px 2px black;
+            font-family: Impact, fantasy;
+            padding: 7px;
+        }
+
+        .header a:hover {
+            color: blueviolet;
+            background-color: whitesmoke;
+            border: 3px solid goldenrod;
+        }
+
+        .general-info {
+            display: flex;
+            margin-top: 25px;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            /* text-align: justify; */
+        }
+
+        .general-info div {
+            margin: 35px;
+            width: 300px;
+            font-family: Brush Script MT, Brush Script Std, cursive;
+            color: rgb(215, 155, 4);
+            font-size: 31px;
+            font-weight: 700;
+            hyphens: auto;
+        }
+
+        .main-section {
+            display: flex;
+        }
+
+        .side-menu {
+            background-color: rgb(217, 144, 221);
+            width: 300px;
+            padding: 15px;
+            margin-left: -10px;
+            height: 370px;
+            position: sticky;
+            top: 107px;
+            border-radius: 0 0 20px 0;
+        }
+
+        .side-menu h2 {
+            font-weight: bold;
+            font-size: 35px;
+            text-shadow: 2px 2px 1px black;
+            color: white;
+        }
+
+        .side-menu ol li {
+            color: rgb(6, 238, 230);
+            text-shadow: 2px 2px 1px black;
+            padding: 10px;
+            width: 120px;
+            font-family: Luminari, fantasy;
+            font-size: 20px;
+            transition: 0.1s;
+
+        }
+
+        .side-menu ol li:hover {
+            cursor: pointer;
+            text-decoration: underline;
+            /* box-shadow: 0 0 7px 2px black; */
+        }
+
+        .side-menu a {
+            color: rgb(242, 248, 246);
+            text-shadow: 3px 3px 3px rgb(252, 3, 3);
+            text-decoration: none;
+        }
+
+        h1 {
+            text-align: center;
+            color: rgb(2, 71, 2);
+            font-family: fantasy;
+            font-size: 45px;
+            text-decoration: underline;
+        }
+
+        .main-text {
+            margin-left: 30px;
+            width: 100%;
+            color: rgb(70, 51, 3);
+        }
+
+        .bottom-section img {
+            width: 500px;
+            border-radius: 20px;
+
+        }
+
+        .bottom-section {
+            display: flex;
+            margin: 40px 100px;
+            align-items: center;
+        }
+
+        .bottom-section div {
+            text-align: right;
+            margin-right: 20px;
+        }
+
+        .button-up,
+        .button-chat {
+            width: 60px;
+            text-align: center;
+            border: 3px solid rgb(206, 4, 246);
+            font-weight: bold;
+            position: fixed;
+            right: 10px;
+        }
+
+        .button-up {
+            background-color: rgb(127, 204, 216);
+            border-radius: 50%;
+            padding: 20px 20px;
+            bottom: 140px;
+        }
+        .button-chat {
+            background-color: rgb(216, 239, 130);
+            padding: 20px 20px;
+            border-radius: 11px;
+            color: rgb(247, 5, 5);
+            bottom: 16px;
+        }
+
+        .button-chat:hover,
+        .button-up:hover {
+            cursor: pointer;
+            color: rgb(5, 72, 17);
+            border: 3px solid rgb(2, 77, 31);
+        }

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <link rel="stylesheet" href="../css/registration.css">
+</head>
+
+<body>
+    <h1>Registration</h1>
+    <form action="">
+        <fieldset>
+            <label for="name">Name:</label>
+            <input class="margin-bottom max-width text-input" type="text" id="name" placeholder="Enter name">
+
+            <label for="email">Email:</label>
+            <input class="margin-bottom max-width text-input" type="email" id="email" placeholder="Enter email">
+
+            <label for="password">Password:</label>
+            <input class="margin-bottom max-width text-input" type="password" id="password"
+                placeholder="Enter password">
+
+            <div class="forgot-password"><a href="#">Forgot password?</a></div><br><br>
+
+            <label for="confirmPassword">Confirm password:</label>
+            <input class="margin-bottom max-width text-input" type="password" id="confirmPassword"
+                placeholder="Enter confirm password">
+
+            <label class="text-underline">Choose color:</label><br>
+            <label class="highlight" for="green">
+                <input class="highlight" type="radio" name="color" id="green">
+                Green
+            </label><br>
+            <label class="highlight" for="pink">
+                <input class="highlight" type="radio" name="color" id="pink">
+                Pink
+            </label><br>
+            <label class="highlight" for="blue">
+                <input class="highlight" type="radio" name="color" id="blue">
+                Blue
+            </label><br><br>
+            <label for="cities">Choose cities:</label>
+            <select class="margin-bottom max-width text-input" name="" id="cities">
+                <option>Odessa</option>
+                <option>Nikopol</option>
+                <option>Dnepropetrovsk</option>
+                <option>Kharkov</option>
+                <option>Kyiv</option>
+            </select>
+
+            <label class="text-underline">Select salad ingredients?</label><br>
+            <div class="salad">
+                <label for="cabbage">
+                    <input type="checkbox" id="cabbage">
+                    CABBAGE
+                </label><br>
+                <label for="tomato">
+                    <input type="checkbox" id="tomato">
+                    TOMATO
+                </label><br>
+                <label for="cucumber">
+                    <input type="checkbox" id="cucumber">
+                    CUCUMBER
+                </label><br>
+                <label for="carrot">
+                    <input type="checkbox" id="carrot">
+                    CARROT
+                </label><br>
+                <label for="onions">
+                    <input type="checkbox" id="onions">
+                    GREEN ONIONS
+                </label><br><br>
+            </div>
+
+            <button class="max-width">Send</button>
+        </fieldset>
+    </form>
+</body>
+
+</html>
