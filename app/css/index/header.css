@@ -1,0 +1,169 @@
+/* Основные стили хэдера */
+.header {
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    padding: 13px;
+    background-color: rgb(237, 166, 112);
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+
+
+.header-nav {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    font-size: 24px;
+}
+form {
+    display: flex;
+    align-items: center;
+}
+form button {
+    margin-left: 5px;
+    background-color: white;
+}
+form button:hover {
+    background-color: yellow;
+    cursor: pointer;
+    border-radius: 7px;
+}
+
+.header-menu {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+.header-link {
+    text-decoration: none;
+    color: rgb(118, 98, 48);
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.header-link:hover {
+    color: #148c52;
+}
+
+.header-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #fa3613;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.2s ease;
+}
+
+.header-btn:hover {
+    background-color: green;
+    color: white;
+}
+
+/* Скрываем чекбокс и бургер на больших экранах */
+.header-checkbox,
+.header-burger {
+    display: none;
+}
+
+@media (max-width: 992px) {
+    .header-nav {
+        gap: 20px;
+    }
+}
+@media (max-width: 968px) {
+    .header-burger {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        width: 28px;
+        height: 20px;
+        cursor: pointer;
+        z-index: 101;
+    }
+
+    .header-burger span {
+        display: block;
+        height: 3px;
+        width: 100%;
+        background-color: #111827;
+        border-radius: 2px;
+        transition: all 0.3s ease;
+    }
+    .header-nav {
+        position: fixed;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background-color: #ffffff;
+        flex-direction: column;
+        align-items: center;
+        padding: 30px 20px;
+        gap: 24px;
+        box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+
+        transform: translateY(-150%);
+        opacity: 0;
+        transition: transform 0.3s ease, opacity 0.3s ease;
+    }
+
+    .header-menu {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .header-link {
+        font-size: 18px;
+    }
+
+    .header-btn {
+        width: 100%;
+        max-width: 250px;
+        text-align: center;
+    }
+}
+@media (max-width: 480px) {
+    .header-container {
+        height: 60px;
+        padding: 0 15px;
+    }
+
+    .header-logo {
+        font-size: 20px;
+    }
+
+    .header-nav {
+        top: 60px;
+    }
+}
+
+.header {
+    grid-area: header;
+}
+
+li a {
+    text-decoration: none;
+}
+
+input {
+    padding: 10px;
+}
+
+input:hover {
+    cursor: pointer;
+    background-color: yellow;
+}

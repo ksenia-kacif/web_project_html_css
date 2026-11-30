@@ -1,0 +1,27 @@
+.side-menu {
+    font-size: 55px;
+    color: rgb(6, 146, 62);
+    font-family: Stencil Std, fantasy;
+    padding: 30px;
+    font-weight: 900;
+
+}
+
+.side-menu .list li {
+    border: 5px solid white;
+    box-shadow: 5px 5px 8px black;
+    margin: 5px;
+}
+
+.side-menu .list li:hover {
+    cursor: pointer;
+    border: 7px solid red;
+    padding: 5px;
+}
+
+.side-menu {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

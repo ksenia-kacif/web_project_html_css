@@ -1,0 +1,78 @@
+h1 {
+    text-align: center;
+    font-family: fantasy;
+    color: rgb(68, 68, 253);
+    text-shadow: 3px 3px 3px rgb(21, 1, 33);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    width: 35%;
+    margin: 0 auto;
+    background-color: aqua;
+}
+
+input,
+label {
+    font-size: 23px;
+    margin: 0px 20px;
+    color: blue;
+    font-family: Bradley Hand, cursive;
+}
+
+input {
+    margin-bottom: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    border: 3px solid rgb(140, 11, 140);
+}
+
+.color-input {
+    padding: 2px;
+}
+
+label {
+    color: rgb(33, 5, 59);
+}
+
+.first-label {
+    margin-top: 10px;
+}
+
+.file-input {
+    border: 0;
+}
+
+button {
+    margin: 0 20px 20px 20px;
+    padding: 15px;
+    font-size: 25px;
+    font-weight: 700;
+    color: rgb(84, 13, 151);
+    border-radius: 10px;
+    border: 3px solid rgb(140, 11, 140);
+}
+
+button:hover {
+    cursor: pointer;
+}
+
+
+@media (max-width: 900px) {
+    form {
+        width: 60%;
+    }
+}
+
+@media (max-width: 600px) {
+    form {
+        width: 80%;
+    }
+}
+
+@media (max-width: 450px) {
+    form {
+        width: 90%;
+    }
+}

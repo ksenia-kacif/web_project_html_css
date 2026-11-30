@@ -1,0 +1,108 @@
+.flower-text {
+    font-size: 22px;
+}
+
+.foto {
+    width: 200px;
+    float: right;
+    margin-left: 15px;
+    margin-bottom: 7px;
+}
+
+div {
+    color: blue;
+}
+
+.container {
+    display: flex;
+    width: 1000px;
+    margin: 40px auto;
+}
+
+.vaza {
+    width: 550px;
+    position: relative;
+    z-index: 1;
+}
+
+.text-left,
+.text-right {
+    text-align: center;
+    width: 300px;
+}
+
+.text-left-1,
+.text-left-2,
+.text-left-3,
+.text-left-4,
+.text-right-1,
+.text-right-2,
+.text-right-3,
+.text-right-4 {
+    position: relative;
+    z-index: 2;
+}
+
+.text-left-1 {
+    left: 150px;
+}
+
+.text-left-2 {
+    left: 172px;
+}
+
+.text-left-3 {
+    left: 123px;
+}
+
+.text-left-4 {
+    left: 123px;
+}
+
+.text-right-1 {
+    right: 145px;
+}
+
+.text-right-2 {
+    right: 175px;
+}
+
+.text-right-3 {
+    right: 125px;
+}
+
+.text-right-4 {
+    right: 121px;
+}
+
+.button-up,
+.button-chat {
+    width: 60px;
+    text-align: center;
+    border: 3px solid rgb(206, 4, 246);
+    font-weight: bold;
+    position: fixed;
+    right: 10px;
+}
+
+.button-up {
+    background-color: rgb(127, 204, 216);
+    border-radius: 50%;
+    padding: 20px 20px;
+    bottom: 140px;
+}
+
+.button-chat {
+    background-color: rgb(216, 239, 130);
+    padding: 20px 20px;
+    border-radius: 11px;
+    color: rgb(247, 5, 5);
+    bottom: 16px;
+}
+
+.button-chat:hover,
+.button-up:hover {
+    cursor: pointer;
+    color: rgb(5, 72, 17);
+    border: 3px solid rgb(2, 77, 31);
+}

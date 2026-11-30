@@ -4,78 +4,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Registration</title>
-    <link rel="stylesheet" href="../css/registration.css">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/pages/registration.css">
 </head>
 
 <body>
-    <h1>Registration</h1>
     <form action="">
-        <fieldset>
-            <label for="name">Name:</label>
-            <input class="margin-bottom max-width text-input" type="text" id="name" placeholder="Enter name">
+        <h1>Registration</h1>
+        <label class="first-label" for="name">Name</label>
+        <input type="text" id="name" placeholder="Enter name">
 
-            <label for="email">Email:</label>
-            <input class="margin-bottom max-width text-input" type="email" id="email" placeholder="Enter email">
+        <label for="lastname">Last name</label>
+        <input type="text" id="lastname" placeholder="Enter last name">
 
-            <label for="password">Password:</label>
-            <input class="margin-bottom max-width text-input" type="password" id="password"
-                placeholder="Enter password">
+        <label for="name">Surname</label>
+        <input type="text" id="surname" placeholder="Enter surname">
 
-            <div class="forgot-password"><a href="#">Forgot password?</a></div><br><br>
+        <label for="age">Age</label>
+        <input type="number" id="age" placeholder="Enter age">
 
-            <label for="confirmPassword">Confirm password:</label>
-            <input class="margin-bottom max-width text-input" type="password" id="confirmPassword"
-                placeholder="Enter confirm password">
+        <label for="date">Date of birth</label>
+        <input type="date" id="date">
 
-            <label class="text-underline">Choose color:</label><br>
-            <label class="highlight" for="green">
-                <input class="highlight" type="radio" name="color" id="green">
-                Green
-            </label><br>
-            <label class="highlight" for="pink">
-                <input class="highlight" type="radio" name="color" id="pink">
-                Pink
-            </label><br>
-            <label class="highlight" for="blue">
-                <input class="highlight" type="radio" name="color" id="blue">
-                Blue
-            </label><br><br>
-            <label for="cities">Choose cities:</label>
-            <select class="margin-bottom max-width text-input" name="" id="cities">
-                <option>Odessa</option>
-                <option>Nikopol</option>
-                <option>Dnepropetrovsk</option>
-                <option>Kharkov</option>
-                <option>Kyiv</option>
-            </select>
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter email">
 
-            <label class="text-underline">Select salad ingredients?</label><br>
-            <div class="salad">
-                <label for="cabbage">
-                    <input type="checkbox" id="cabbage">
-                    CABBAGE
-                </label><br>
-                <label for="tomato">
-                    <input type="checkbox" id="tomato">
-                    TOMATO
-                </label><br>
-                <label for="cucumber">
-                    <input type="checkbox" id="cucumber">
-                    CUCUMBER
-                </label><br>
-                <label for="carrot">
-                    <input type="checkbox" id="carrot">
-                    CARROT
-                </label><br>
-                <label for="onions">
-                    <input type="checkbox" id="onions">
-                    GREEN ONIONS
-                </label><br><br>
-            </div>
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter password">
 
-            <button class="max-width">Send</button>
-        </fieldset>
+        <label for="color">Color</label>
+        <input class="color-input" type="color" id="color">
+
+        <label for="file">Choose file:</label>
+        <input class="file-input" type="file" id="file">
+
+        <button>Register</button>
     </form>
 </body>
 

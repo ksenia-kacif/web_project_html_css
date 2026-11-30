@@ -1,0 +1,60 @@
+.fruits {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product {
+    width: 250px;
+    text-align: center;
+
+    border-radius: 7px;
+    background-color: white;
+    margin: 7px;
+}
+
+img {
+    width: 200px;
+    margin-top: 20px;
+}
+
+.product .name {
+    text-align: left;
+    margin-left: 25px;
+    font-size: 20px;
+}
+
+.product .price-container {
+    display: flex;
+    justify-content: flex-end;
+    margin: 10px 25px 10px 0;
+}
+
+.product .price {
+    font-size: 30px;
+}
+
+.product .description-price {
+    color: rgba(0, 0, 0, 0.521);
+    padding-top: 15px;
+    margin-left: 5px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    justify-items: center;
+}
+
+@media (max-width: 1190px) {
+    .products {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 980px) {
+    .products {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+}
